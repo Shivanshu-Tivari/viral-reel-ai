@@ -1,0 +1,30 @@
+# Secrets & environment variables
+.env
+*.env
+!.env.example
+
+# Runtime data, database, downloads, clips, cache & browser profile
+storage/
+temp_edge_profile/
+
+# Large bundled executables (exceed GitHub's 100 MB file limit)
+backend/bin/*.exe
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/tsconfig.tsbuildinfo
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
